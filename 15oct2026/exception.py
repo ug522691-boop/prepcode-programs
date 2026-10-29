@@ -4,5 +4,5 @@ try:
     print(int(a)/int(b))
 except ValueError:
     print("Give the number as a input")
-except ZeroDivisionError:
+except ZeroDivisionError:                    
     print("Cannot Divide by Zero")

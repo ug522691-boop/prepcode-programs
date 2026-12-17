@@ -11,7 +11,7 @@ class animal:
 
                 class dog(animal):
                     def __init__(self,name,breed):
-                        super()__init__(name)
+                        super().__init__(name)
                         self.breed=breed
 
                         def speak(self):

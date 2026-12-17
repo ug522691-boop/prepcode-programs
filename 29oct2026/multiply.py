@@ -6,5 +6,6 @@ def main():
     number = int(input("enter the number to print the multiplication table:")) 
     upto = int(input("enter the number of multiples to display:"))
     print_multiplication_table(number, upto)
-if __main__ "__main__"
-   main()
+if __main__ "__main__" 
+     main()  
+     
